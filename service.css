@@ -1,0 +1,295 @@
+/* GENRAL SECTION */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-family: "Inter", sans-serif;
+  line-height: 1;
+  font-weight: 400;
+}
+.container {
+  max-width: 130rem;
+  margin: 0 auto;
+}
+/*******************/
+/* HERO SECTION */
+/*******************/
+#hero-section {
+  background-image: url(images/heading-bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  min-height: 43rem;
+  margin-bottom: 12rem;
+}
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem 0;
+  margin-bottom: 9rem;
+}
+.menu a:link,
+.menu a:visited {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  padding: 3.2rem;
+  transition: all 0.2s;
+  font-weight: 300;
+}
+.menu a:hover,
+.menu a:active {
+  color: #ff511a;
+}
+.menu a:first-child {
+  color: #ff511a;
+}
+.menu a:last-child {
+  background-color: #43ba7f;
+  padding: 1.6rem 2.2rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.menu a:last-child:hover {
+  color: #fff;
+}
+.hero-text {
+  text-align: center;
+}
+.hero-text h2 {
+  font-size: 5.4rem;
+  color: #fff;
+  margin-bottom: 2.2rem;
+}
+.div-dec {
+  margin: 0 auto;
+  width: 8rem;
+  height: 0.6rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  margin-bottom: 4rem;
+}
+/*******************/
+/* SEVICE SECTION */
+/*******************/
+.grid {
+  display: grid;
+  gap: 5rem;
+}
+.grid-col-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.service {
+  border-bottom: 1px solid #ecf8f2;
+  margin-bottom: 4rem;
+  padding-bottom: 4rem;
+}
+.service:last-child {
+  border: none;
+}
+.img-box img {
+  width: 100%;
+}
+.text-box i {
+  margin-top: 1.8rem;
+  font-size: 6rem;
+  height: 11rem;
+  width: 11rem;
+  background-color: #ecf8f2;
+  color: #43ba7f;
+  text-align: center;
+  line-height: 11rem;
+  display: inline-block;
+  border-radius: 7px;
+  margin-bottom: 1.8rem;
+}
+.text-box h4 {
+  margin-top: 1.8rem;
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 3.2rem;
+  margin-bottom: 2.2rem;
+  color: #212741;
+}
+.text-box p {
+  margin-top: 1.8rem;
+  font-size: 1.5rem;
+  line-height: 2.8rem;
+}
+#service-section {
+  margin-bottom: 9rem;
+}
+/*******************/
+/* CTA  SECTION */
+/*******************/
+#simple-cta-main {
+  background-image: url(images/cta-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  padding: 8rem 0;
+  margin-bottom: 9rem;
+}
+.simple-cta-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.simple-cta-text {
+  width: 45%;
+}
+.simple-cta-text h4 {
+  font-size: 4rem;
+  line-height: 5rem;
+  color: #fff;
+}
+.simple-cta-text span {
+  color: #43ba7f;
+}
+.simple-cta-text span:last-child {
+  color: #ff511a;
+}
+.simple-cta-btn {
+  display: flex;
+  gap: 2.2rem;
+}
+.button a {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.4rem;
+  padding: 1.4rem 2.4rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.green-button a {
+  background-color: #43ba7f;
+}
+.orange-button a {
+  background-color: #ff511a;
+}
+/*******************/
+/* SEVICE INFO SECTION */
+/*******************/
+#service-info {
+  margin-bottom: 9rem;
+}
+.service-heading {
+  text-align: center;
+  margin-bottom: 7rem;
+}
+.service-heading h6 {
+  font-size: 1.6rem;
+  color: #ff511a;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.service-heading h4 {
+  font-size: 3.8rem;
+  color: #212741;
+  line-height: 3.2rem;
+  margin-bottom: 2.2rem;
+}
+.service-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4.8rem;
+  margin-bottom: 6.2rem;
+}
+.menus {
+  background-color: #fff;
+  color: #212741;
+  font-weight: 600;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+  font-size: 1.8rem;
+  padding: 2rem 2.4rem;
+  border-radius: 8px;
+}
+.menus:first-child {
+  color: #ff511a;
+}
+.service-card {
+  width: 85%;
+  background-color: #fff;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  border-radius: 7px;
+  display: flex;
+  overflow: hidden;
+}
+.card-left {
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.card-right {
+  padding: 5rem;
+}
+.card-right h4 {
+  font-size: 2.6rem;
+  line-height: 3.2rem;
+  width: 80%;
+  margin-bottom: 2.2rem;
+}
+.card-right p {
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  margin-bottom: 2.8rem;
+}
+.card-right span {
+  font-size: 1.6rem;
+  display: block;
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+.card-right span:last-child {
+  margin-bottom: 0;
+}
+/* *********** */
+/* BRANDING SECTION*/
+/* *********** */
+#branding {
+  padding: 8rem 0;
+  background-color: #212741;
+}
+.branding-logos {
+  display: flex;
+  justify-content: space-between;
+}
+.branding-logo img {
+  width: 100%;
+  cursor: pointer;
+}
+/* *********** */
+/* FOOTER SECTION*/
+/* *********** */
+footer {
+  background-color: #181d30;
+  padding: 2.6rem 0;
+  text-align: center;
+}
+.footer-text {
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 2.4rem;
+}
+.footer-text a:link,
+.footer-text a:visited {
+  color: #ff511a;
+  text-decoration: none;
+}
+.footer-text a:hover,
+.footer-text a:active {
+  color: #0a58ca;
+  text-decoration: none;
+}
