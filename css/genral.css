@@ -54,7 +54,7 @@ body {
   position: relative;
 }
 ::selection {
-  background: #ff511a; /* background when text is selected */
+  background: #838883; /* background when text is selected */
   color: #ffffff;
 }
 .container {
